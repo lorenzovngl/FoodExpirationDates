@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">Food Expiration Dates</string>
-    <string name="app_name_short">Food Expirations</string>
+    <string name="app_name_short">Kedaluwarsa Makanan</string>
     <string name="n_days_ago">%1$d hari lalu</string>
     <string name="yesterday">Kemarin</string>
     <string name="today">Hari ini</string>
@@ -100,7 +100,6 @@
     <string name="notification_time_desc">Setiap hari Anda akan menerima notifikasi berisi daftar barang Anda:\n- sudah kalauarsa\n- yang kedaluwarsa pada tanggal saat ini\n- yang masih tersisa sehari hingga tanggal kedaluwarsa.</string>
     <string name="contacts">Kontak</string>
     <string name="privacy">Privasi</string>
-
     <string name="food_quantity_title">Jumlah makanan</string>
     <string name="food_quantity_package_count">Jumlah kemasan</string>
     <string name="food_quantity_package_count_description">Kemasan atau satuan</string>
@@ -110,8 +109,32 @@
     <string name="food_quantity_increase">Tambah</string>
     <string name="food_quantity_decrease">Kurangi</string>
     <string name="food_quantity_total">JUMLAH TOTAL</string>
-
     <plurals name="food_quantity_packages">
         <item quantity="other">%d kemasan</item>
     </plurals>
+    <string name="clear_all_items" tools:ignore="MissingTranslation">Hapus semua item</string>
+    <string name="clear_all_items_confirmation" tools:ignore="MissingTranslation">Apakah kamu yakin ingin menghapus semua item? Tindakan ini tidak bisa dibatalkan.</string>
+    <string name="delete_all" tools:ignore="MissingTranslation">Hapus semua</string>
+    <string name="notifications_disabled">Notifikasi dinonaktifkan</string>
+    <string name="notifications_disabled_message">Anda telah menonaktifkan notifikasi secara permanen. Untuk menerima peringatan kedaluwarsa, Anda harus mengaktifkannya secara manual melalui Pengaturan ponsel.</string>
+    <string name="open_settings">Buka Pengaturan</string>
+    <string name="search">Pencarian…</string>
+    <string name="onboarding_next">Lanjut</string>
+    <string name="onboarding_back">Kembali</string>
+    <string name="onboarding_skip">Lewati</string>
+    <string name="onboarding_get_started">Mulai</string>
+    <string name="onboarding_welcome_title">Selamat datang di %1$s!</string>
+    <string name="onboarding_manage_title">Makanan Anda, tertata rapi</string>
+    <string name="onboarding_notifications_title">Jangan pernah melewatkan tanggal kedaluwarsa</string>
+    <string name="onboarding_notifications_description">Aktifkan notifikasi untuk menerima pengingat sebelum makanan Anda kedaluwarsa.</string>
+    <string name="onboarding_notifications_enable">Aktifkan notifikasi</string>
+    <string name="onboarding_notifications_enabled">Notifikasi diaktifkan!</string>
+    <string name="onboarding_notifications_optional">Anda juga dapat melanjutkan tanpa notifikasi dan mengaktifkannya nanti di Pengaturan.</string>
+    <string name="onboarding_time_title">Pilih waktu pengingat Anda</string>
+    <string name="onboarding_time_description">Kapan Anda ingin menerima pengingat harian mengenai kedaluwarsa makanan Anda?</string>
+    <string name="onboarding_time_save">Simpan waktu pengingat</string>
+    <string name="onboarding_time_saved">Waktu pengingat tersimpan!</string>
+    <string name="onboarding_ready_title">Semuanya sudah siap!</string>
+    <string name="onboarding_ready_description">Anda siap untuk mulai melacak makanan Anda dan tanggal kedaluwarsanya.\n\nMulailah dengan menambahkan beberapa barang dari kulkas atau lemari dapur Anda. Seiring bertambahnya daftar Anda, %1$s akan membantu Anda melihat apa yang harus digunakan terlebih dahulu dan tetap mengontrol persediaan makanan Anda.</string>
+    <string name="onboarding_ready_hint">Anda selalu dapat menyesuaikan preferensi Anda nanti di Pengaturan.</string>
 </resources>
