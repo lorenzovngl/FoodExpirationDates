@@ -10,7 +10,7 @@ interface ExpirationDatesDao {
     fun getAll(): Flow<List<ExpirationDate>>
 
     @Query("SELECT * FROM expiration_dates WHERE id = :id")
-    suspend fun getOne(id: Int): ExpirationDate
+    suspend fun getOne(id: Int): ExpirationDate?
 
     @Insert
     suspend fun insertAll(dates: List<ExpirationDate>)

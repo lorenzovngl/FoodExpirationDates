@@ -13,7 +13,7 @@ class ExpirationDatesRepositoryImpl @Inject constructor(
         return expirationDateDao.getAll()
     }
 
-    override suspend fun getOne(id: Int): ExpirationDate {
+    override suspend fun getOne(id: Int): ExpirationDate? {
         return expirationDateDao.getOne(id)
     }
 

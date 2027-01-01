@@ -122,7 +122,7 @@ class FoodListViewModel @Inject constructor(
 
     fun deleteFoodItem(itemId: Int) {
         viewModelScope.launch {
-            val item = repository.getOne(itemId)
+            val item = repository.getOne(itemId) ?: return@launch
             repository.deleteExpirationDate(itemId)
             analyticsTracker.logEvent(AnalyticsEvent.FOOD_DELETED)
             _foodDeletedEvents.send(
